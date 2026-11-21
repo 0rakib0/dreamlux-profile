@@ -1,10 +1,65 @@
 [
     {
         "id": 1,
+        "name": "Soptorshi Roy",
+        "designation": "Student",
+        "message": "ভাইয়া ড্রেসিং টেবিলটি পেয়েছি অনেক সুন্দর হয়েছে আমার রুমের সাথে বেশ মানিয়েছে। আমি অন্যান্য কোম্পানি থেকে অনেক প্রোডাক্ট নিয়েছি কিন্তু আপনাদের দাম ও প্রোডাক্ট কোয়ালিটি দুইটাই বেস্ট।",
+        "image": "/reviews/review-5.jpg"
+    },
+    {
+        "id": 2,
         "name": "Ruksana Begume",
         "designation": "House Wife",
         "message": "আলহামদুলিল্লাহ প্রোডাক্ট অনেক সুন্দর হয়েছে। খুব টেনশনে ছিলাম, যেমন দেখেছি তেমন পাবো কিনা। অবশেষে যেমন চেয়েছি তেমনি পেলাম । ধন্যবাদ আপনাদেরকে। প্রোডাক্ট ডেলিভারি আরো দ্রুত দিলে আরো বেশি অর্ডার পাবেন।",
         "image": "/reviews/review-1.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Tamanna Islam",
+        "designation": "House Wife",
+        "message": "আসসালামু আলাইকুম ভাইয়া প্রোডাক্ট পেয়েছি। আপনি যেভাবে বলেছিলেন ঠিক সেভাবেই হয়েছে রুমে খুব মানানসই হয়েছে। ধন্যবাদ।",
+        "image": "/reviews/review-2.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Soriful Islam",
+        "designation": "House Wife",
+        "message": "আসসালামু আলাইকুম ভাইয়া প্রোডাক্ট পেয়েছি। আপনি যেভাবে বলেছিলেন ঠিক সেভাবেই হয়েছে রুমে খুব মানানসই হয়েছে। ধন্যবাদ।",
+        "image": "/reviews/review-3.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Lopa Islam",
+        "designation": "House Wife",
+        "message": "সুন্দর হয়েছে ভাইয়া",
+        "image": "/reviews/review-6.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Farhana Nipa",
+        "designation": "House Wife",
+        "message": "আপনাদের কোয়ালিটি এবং ফিনিশিং অনেক সুন্দর ইনশাহআল্লাহ আগামীতে আরো প্রোডাক্ট নিবো।",
+        "image": "/reviews/review-4.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Tahmina Islam",
+        "designation": "House Wife",
+        "message": "Looking Nice।",
+        "image": "/reviews/review-7.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Fatema Yesmin",
+        "designation": "House Wife",
+        "message": "কথা আর কাজে মিল আছে। আপনাদের সার্ভিস ভালোই লাগসে",
+        "image": "/reviews/review-8.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Ekra Begum",
+        "designation": "House Wife",
+        "message": "MaShaAllah, Onek Sundor hoise",
+        "image": "/reviews/review-9.jpg"
     }
-    
 ]
