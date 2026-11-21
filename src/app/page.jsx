@@ -1,4 +1,5 @@
 import AboutUs from "@/components/aboutUs/AboutUs";
+import { Suspense } from "react";
 import Banner from "@/components/banner/Banner";
 import ClientProblem from "@/components/clientProblemSolution/ClientProblem";
 import DigitalDisplay from "@/components/digitalDisplay/DigitalDisplay";
@@ -24,7 +25,9 @@ export default function Home() {
 
         {/* recently delivery product photo gallary */}
         <div className="bg-white rounded-lg p-2 my-16">
-          <Gellery></Gellery>
+            <Suspense fallback={<p className="text-center py-10">Loading Gallery...</p>}>
+                <Gellery />
+            </Suspense>
         </div>
 
         {/* abount section */}
