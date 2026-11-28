@@ -37,10 +37,11 @@ function GelleryDisplay({ gallerys = [] }) {
         selectedCategory === "All"
             ? gallerys
             : gallerys.filter(
-                  (gallery) =>
-                      gallery.category?.toLowerCase() ===
-                      selectedCategory.toLowerCase()
-              );
+                (gallery) =>
+                    gallery.category?.toLowerCase() ===
+                    selectedCategory.toLowerCase()
+            );
+
 
     const handleCategoryChange = (category) => {
         const params = new URLSearchParams(searchParams.toString());
@@ -53,10 +54,11 @@ function GelleryDisplay({ gallerys = [] }) {
 
         const query = params.toString();
 
-        router.replace(query ? `${pathname}?${query}` : pathname, {
+        router.push(query ? `/gellery?${query}` : "/gellery", {
             scroll: false,
         });
     };
+
 
     const openModal = (image) => {
         setSelectedImage(image);
@@ -73,11 +75,10 @@ function GelleryDisplay({ gallerys = [] }) {
                         type="button"
                         onClick={() => handleCategoryChange(category)}
                         aria-pressed={selectedCategory === category}
-                        className={`rounded-lg border px-4 py-2 text-sm font-semibold transition duration-300 ${
-                            selectedCategory === category
+                        className={`rounded-lg border px-4 py-2 text-sm font-semibold transition duration-300 ${selectedCategory === category
                                 ? "border-[#0E6B66] bg-[#0E6B66] text-white shadow-md"
                                 : "border-[#0E6B66]/30 bg-white text-[#0E6B66] hover:bg-[#0E6B66] hover:text-white"
-                        }`}
+                            }`}
                     >
                         {category === "All" ? "সবগুলো" : category}
                     </button>
@@ -91,9 +92,8 @@ function GelleryDisplay({ gallerys = [] }) {
                         <button
                             key={gallery.id}
                             type="button"
-                            aria-label={`ছবি বড় করে দেখুন: ${
-                                gallery.title || gallery.category || "Furniture"
-                            }`}
+                            aria-label={`ছবি বড় করে দেখুন: ${gallery.title || gallery.category || "Furniture"
+                                }`}
                             className="group relative overflow-hidden rounded-xl border border-gray-200 text-left"
                             onClick={() => openModal(gallery.image)}
                         >
