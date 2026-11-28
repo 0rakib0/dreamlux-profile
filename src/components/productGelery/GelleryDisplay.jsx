@@ -10,7 +10,7 @@ const categories = [
     "All",
     "Bed",
     "Bedroom Set",
-    "Almira",
+    "Almira & Showcase",
     "Cabinet",
     "Dining Table",
     "Sofa",
